@@ -1,0 +1,21 @@
+/*
+style.css
+demonstrates basic CSS rules
+*/
+
+h1 {
+ font-family: "Comic Sans MS", Arial, sans-serif;
+ color: purple;
+}
+
+p {
+ color: white;
+ font-size:16pt;
+}
+ol {
+ list-style: lower-roman;
+}
+
+body {
+ background-color:green; #F0F0F0;
+}
